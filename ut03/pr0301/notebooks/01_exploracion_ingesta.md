@@ -122,8 +122,4 @@ s3_client.put_object(
      'ServerSideEncryption': 'AES256'}
 
 
-
-
-```python
-
-```
+**:arrow_left: [Volver atras](../pr0301.md)**
