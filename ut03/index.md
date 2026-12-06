@@ -7,5 +7,6 @@ layout: default
 ## :notebook: Practicas
 ---
 + ### :pencil: [pr0301](./pr0301/pr0301.md)
++ ### :pencil: [pr0302](./pr0302/pr0302.md)
 ---
 **:arrow_left: [Volver atras](../index.md)**
