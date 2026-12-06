@@ -1,4 +1,4 @@
-**:arrow_left: [Volver atras](../index.md)**
+**:arrow_left: [Volver atras](../pr0302.md)**
 ```python
 import io
 import json
@@ -491,4 +491,4 @@ if total:
 
     17 de 26 playas AEMET emparejadas (65.4%)
 
-**:arrow_left: [Volver atras](../index.md)**
+**:arrow_left: [Volver atras](../pr0302.md)**
